@@ -1,0 +1,5 @@
+apiVersion: v2
+name: promgra
+description: Prometheus, Grafana and Blackbox Exporter for the Flask lab
+type: application
+version: 0.1.0
